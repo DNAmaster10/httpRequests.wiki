@@ -96,7 +96,7 @@ Default : -#-
 
 It's impossible to use spaces in the /httpsend command in the data part of the command. This is because the plugin will view it as a separate argument in the command.
 
-For example, if i wanted to send the text "Hello World!" in a POST request, I need to replace all space characters with the character specified by this config option. By default, this command would look like: /httpsend POST http://example.com text=Hello-#-World!
+For example, if i wanted to send the text "Hello World!" in a POST request, I need to replace all space characters with the character specified by this config option. By default, this command would look like: /httpsend POST http://example.com text="Hello-#-World!"
 
 Upon sending the request, the plugin will replace all instances of this character or sequence of letters with spaces.
 
