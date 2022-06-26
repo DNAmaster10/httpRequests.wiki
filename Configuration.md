@@ -64,7 +64,7 @@ Enables / disables the use of the blacklist
 
 ## Blacklist
 
-WHen UseBlacklist is set to true, the plugin will only send requests to addresses not listed in the blacklist. Addresses can be separated by a ",". For example, www.example.com,http://google.com
+When UseBlacklist is set to true, the plugin will only send requests to addresses not listed in the blacklist. Addresses can be separated by a ",". For example, www.example.com,http://google.com
 
 # UseGlobalCooldown
 
@@ -105,3 +105,29 @@ Upon sending the request, the plugin will replace all instances of this characte
 Default : true
 
 Toggling this option allows / disallows the plugin's config to be reloaded without having to restart the server.
+
+# AllowResponseProcessing
+
+Default : false
+
+Enables / disables processing of HTTP responses received by the server. This can be dangerous if you don't know what you are doing. Please refer to the section of this wiki on Request Processing to find out more.
+
+## UseResponseWhitelist
+
+Default : false
+
+Enables / disables the use of processing whitelist. With this enabled, only if the response is received from an address in the whitelist will the response processing script be run. Allows for administrators to only process responses from trusted addresses, such as their own websites.
+
+### ResponseProcessingWhitelist
+
+When UseResponseWhitelist is set to true, the plugin will only process responses received from addresses listed in the whitelist. Addresses can be separated by a ",". For example, www.example.com,http://google.com
+
+## UseResponseBlacklist
+
+Default : false
+
+Enables / disables the use of processing blacklist. With this enabled, only is the response received is not from an address in the ResponseProcessingBlacklist will the processing script be run.
+
+### ResponseProcessingBlacklist
+
+When UseResponseBlacklist is set to true, the plugin will only run the response processing script if the received response is from an address not listed in the blacklist. Addresses can be separated by a ",". For example, www.example.com,http://google.com
