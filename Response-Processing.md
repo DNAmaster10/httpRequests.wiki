@@ -5,8 +5,8 @@ Response processing allows for administrators to run different commands on the s
 Response processing code must be written in JavaScript. The file containing this JavaScript can be found at /plugins/HttpRequests/requestProcessing.js
 
 Inside this file, you will find the following code:
-`
+
 function main (httpResponseCode, httpResponseBody, httpUrl, sender) {
+
   return 'nothing';
 }
-`
