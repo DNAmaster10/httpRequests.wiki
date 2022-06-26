@@ -13,3 +13,11 @@ Values can be specified in the third argument of the command. This is optional, 
 To send application/x-www-form-urlencoded values, you can do `/httpsend POST/GET http://example.com username="bob"&password="1234"`. Note that you do **NOT** need to specify the encoding type for this type of data. 
 
 To send json encoded values, you can do `/httpsend POST/GET http://example.com {"username":"bob","password":"1234"} application/json`. Note that here, you **DO** need to include the encoding type at the end of the command.
+
+If you want to include spaces in string send within your request, you must substitute all spaces with the SpaceCharacter set in your plugin's config. By default, this is -#-. For example, `/httpsend POST/GET http://example.com username="jim-#-bob"`. All instances of this character will be replaced with a space upon the sending of the request.
+
+### httpreload
+
+Usage : /httpreload
+
+Reloads the plugins config. Note, that this does not need to be run to reload the JavaScript file used by response processing, as this is reloading upon each process call.
