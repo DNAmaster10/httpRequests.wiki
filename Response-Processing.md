@@ -7,6 +7,5 @@ Response processing code must be written in JavaScript. The file containing this
 Inside this file, you will find the following code:
 
 function main (httpResponseCode, httpResponseBody, httpUrl, sender) {
-
-  return 'nothing';
+    return 'nothing';
 }
