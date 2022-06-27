@@ -16,7 +16,7 @@ When programming inside this function, you will have access to the following var
 
 httpResponseCode is the response code received by the server. You can use this to check if a request was successful or not.
 httpResponseBody is the text received within the response.
-httpUrl is the address the request was sent to
+httpUrl is the address the request was sent to.
 sender is the name of the person who sent the request. If the request was not sent by a player, it will either have the value "console" or "command_block"
 
 A value **MUST** be returned from this function, even if you don't want to do anything with the response. By default, the function returns "nothing". Returning this will do... well... nothing. The server will just move on. If the returned text does NOT equal "nothing", the server will execute it from the console as if it were a command.
