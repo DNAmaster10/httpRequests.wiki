@@ -118,7 +118,7 @@ Default : 500
 
 Specifies the amount of time in milliseconds to be used with URL specific cooldown.
 
-#MaxQueueSize
+# MaxQueueSize
 
 Default : -1
 
